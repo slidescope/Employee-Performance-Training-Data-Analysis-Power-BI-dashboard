@@ -1,0 +1,201 @@
+id,age,years_experience,monthly_salary,training_hours,department,job_level,education_level,performance_rating
+1,27,5,10168,87,Marketing,Manager,Bachelor,Average
+2,37,12,14392,3,Sales,Mid,PhD,Poor
+3,37,4,10514,57,Engineering,Manager,PhD,Poor
+4,24,3,3238,20,Finance,Mid,High School,Excellent
+5,33,7,8928,84,Sales,Manager,High School,Average
+6,34,11,6425,59,Marketing,Senior,PhD,Good
+7,49,15,10523,7,Operations,Senior,Bachelor,Poor
+8,43,4,2555,44,Engineering,Manager,Bachelor,Poor
+9,43,22,13021,65,Marketing,Manager,PhD,Excellent
+10,26,1,4192,30,HR,Senior,High School,Average
+11,25,4,9960,92,Engineering,Manager,Master,Average
+12,31,10,3137,97,Marketing,Entry,Bachelor,Good
+13,29,1,6385,20,HR,Entry,PhD,Excellent
+14,31,5,12783,67,Operations,Mid,Bachelor,Poor
+15,25,1,11901,40,Sales,Senior,PhD,Good
+16,30,1,3492,51,Sales,Senior,High School,Average
+17,41,7,9474,88,Engineering,Mid,Master,Average
+18,55,8,14780,82,Finance,Mid,Master,Poor
+19,25,0,14463,98,HR,Mid,Master,Good
+20,44,7,14108,84,Operations,Entry,Master,Excellent
+21,44,8,4168,40,Engineering,Entry,High School,Average
+22,33,10,6930,57,Finance,Entry,High School,Excellent
+23,59,17,13282,70,HR,Mid,PhD,Poor
+24,38,0,5359,54,Finance,Manager,Bachelor,Average
+25,46,11,12130,12,Marketing,Mid,PhD,Good
+26,58,4,3151,55,Operations,Manager,PhD,Excellent
+27,36,1,13360,0,Operations,Manager,Bachelor,Good
+28,32,5,12773,19,HR,Manager,High School,Poor
+29,44,3,14467,65,Engineering,Mid,Bachelor,Average
+30,56,32,9763,46,Engineering,Manager,PhD,Excellent
+31,30,4,11264,100,Marketing,Manager,High School,Poor
+32,39,18,2587,96,Operations,Senior,PhD,Excellent
+33,39,18,9340,53,Operations,Entry,Master,Average
+34,53,1,7067,58,Operations,Mid,High School,Good
+35,60,35,3559,72,Sales,Entry,Bachelor,Excellent
+36,51,5,5456,69,Engineering,Manager,High School,Poor
+37,51,4,2436,53,Engineering,Manager,PhD,Poor
+38,24,3,10560,67,Sales,Entry,Master,Good
+39,25,2,11643,74,Sales,Senior,PhD,Poor
+40,39,9,13944,73,HR,Mid,PhD,Average
+41,46,9,4002,7,HR,Manager,High School,Good
+42,33,7,13589,100,Marketing,Senior,Master,Average
+43,52,7,2549,95,Marketing,Mid,High School,Excellent
+44,33,2,12057,1,Operations,Mid,PhD,Good
+45,43,4,4556,71,Sales,Senior,PhD,Excellent
+46,22,0,9194,93,Marketing,Senior,High School,Good
+47,44,20,14633,93,Engineering,Mid,Master,Excellent
+48,32,3,2701,60,HR,Senior,PhD,Poor
+49,34,10,7992,9,Marketing,Manager,PhD,Average
+50,58,32,14516,26,Finance,Mid,Bachelor,Excellent
+51,41,5,8255,67,Engineering,Entry,High School,Poor
+52,34,1,6762,89,Finance,Manager,High School,Excellent
+53,42,15,12075,67,Engineering,Entry,PhD,Good
+54,37,10,8471,2,Marketing,Senior,Bachelor,Excellent
+55,33,7,8635,49,Marketing,Senior,Bachelor,Good
+56,52,7,14133,90,HR,Entry,High School,Excellent
+57,34,7,3557,64,Engineering,Manager,Bachelor,Excellent
+58,31,0,7226,38,Sales,Senior,PhD,Good
+59,36,1,7055,78,Finance,Entry,High School,Good
+60,60,14,11655,72,Marketing,Entry,Bachelor,Excellent
+61,30,5,14413,45,Operations,Manager,Master,Excellent
+62,59,0,7486,3,Marketing,Entry,Master,Good
+63,34,11,13482,95,Operations,Mid,Bachelor,Poor
+64,44,12,13912,19,HR,Senior,PhD,Poor
+65,46,14,4587,62,HR,Entry,PhD,Poor
+66,49,14,14528,16,Sales,Manager,Master,Average
+67,50,27,9737,58,Engineering,Senior,Master,Poor
+68,31,4,3031,51,Marketing,Manager,Bachelor,Good
+69,44,1,11819,77,Operations,Manager,Bachelor,Average
+70,29,4,7331,52,Sales,Entry,PhD,Excellent
+71,37,14,9738,23,Operations,Senior,Master,Poor
+72,45,18,5073,86,Sales,Senior,PhD,Excellent
+73,32,3,13260,57,Engineering,Manager,Bachelor,Poor
+74,48,10,4523,90,Finance,Mid,High School,Excellent
+75,27,1,8681,34,Finance,Manager,Master,Poor
+76,46,15,13664,96,Marketing,Entry,PhD,Average
+77,41,14,14734,91,HR,Entry,PhD,Good
+78,56,3,9703,86,Finance,Mid,Bachelor,Excellent
+79,48,15,5446,34,Sales,Manager,Bachelor,Good
+80,32,6,12596,6,Operations,Mid,Bachelor,Average
+81,56,6,2324,15,Finance,Manager,High School,Average
+82,27,4,5305,47,Operations,Senior,Master,Poor
+83,41,10,5622,78,Engineering,Manager,Master,Good
+84,24,3,5939,62,HR,Entry,High School,Excellent
+85,39,11,9853,57,Operations,Mid,High School,Poor
+86,55,30,13269,39,Sales,Manager,Bachelor,Excellent
+87,38,15,9370,78,Marketing,Entry,High School,Good
+88,59,27,4560,100,Operations,Senior,PhD,Good
+89,59,0,7281,94,Operations,Manager,PhD,Good
+90,33,12,9699,76,Marketing,Manager,PhD,Good
+91,30,6,5430,84,Engineering,Mid,PhD,Poor
+92,29,3,4638,5,Marketing,Mid,High School,Good
+93,45,23,3650,87,HR,Mid,Bachelor,Excellent
+94,41,15,7064,65,Finance,Senior,PhD,Average
+95,41,18,7481,6,Operations,Senior,High School,Poor
+96,54,31,10665,45,HR,Manager,High School,Excellent
+97,24,3,9968,7,HR,Entry,High School,Poor
+98,59,0,13319,67,HR,Mid,Bachelor,Excellent
+99,52,15,8005,50,Finance,Senior,PhD,Poor
+100,32,6,2676,62,Finance,Senior,Master,Poor
+101,32,3,7526,16,Finance,Mid,PhD,Excellent
+102,58,17,12042,14,HR,Mid,Bachelor,Excellent
+103,55,25,14498,35,Engineering,Manager,PhD,Good
+104,56,17,10038,60,Operations,Mid,PhD,Poor
+105,60,20,11836,5,HR,Entry,Master,Good
+106,30,6,11124,63,Finance,Mid,Master,Excellent
+107,49,23,13274,71,Operations,Manager,Master,Poor
+108,31,3,3928,0,Finance,Senior,High School,Poor
+109,41,15,3463,70,Engineering,Mid,High School,Average
+110,32,6,13769,90,Engineering,Senior,High School,Good
+111,32,6,7247,67,Sales,Manager,High School,Excellent
+112,39,17,9474,95,Sales,Senior,PhD,Average
+113,40,2,5855,77,HR,Entry,Bachelor,Good
+114,39,13,13135,3,Finance,Entry,Master,Excellent
+115,60,0,3703,14,HR,Senior,Bachelor,Good
+116,60,35,8613,52,Marketing,Entry,Master,Good
+117,47,16,2908,63,Finance,Senior,High School,Good
+118,46,9,4135,68,Engineering,Senior,High School,Average
+119,53,11,6221,16,Sales,Entry,High School,Excellent
+120,42,7,12675,53,Marketing,Senior,High School,Excellent
+121,26,5,4436,100,Engineering,Senior,Master,Excellent
+122,54,2,3481,39,HR,Manager,High School,Excellent
+123,58,15,3259,69,Sales,Manager,Bachelor,Excellent
+124,23,0,10453,43,Finance,Entry,Master,Good
+125,58,28,5775,80,Marketing,Manager,PhD,Poor
+126,37,6,12220,83,Engineering,Mid,Master,Excellent
+127,39,17,3794,65,Finance,Manager,High School,Average
+128,44,14,2213,67,HR,Entry,Bachelor,Excellent
+129,50,6,6575,28,Engineering,Entry,Bachelor,Excellent
+130,24,1,14199,73,Finance,Senior,Bachelor,Poor
+131,24,2,7114,32,Finance,Entry,Master,Poor
+132,37,9,13118,43,Finance,Entry,Bachelor,Poor
+133,58,14,12308,38,Marketing,Senior,Master,Poor
+134,52,8,6352,8,Marketing,Manager,Bachelor,Good
+135,22,1,13492,95,Finance,Mid,Master,Excellent
+136,32,8,6204,61,Operations,Mid,PhD,Good
+137,28,6,10450,83,Marketing,Mid,Bachelor,Average
+138,38,5,3730,1,Operations,Entry,PhD,Excellent
+139,44,23,11862,59,Operations,Entry,Master,Excellent
+140,43,8,3088,58,Marketing,Manager,High School,Average
+141,57,25,8271,27,Sales,Manager,High School,Poor
+142,31,3,14416,55,Finance,Senior,Bachelor,Average
+143,35,12,13846,88,Sales,Entry,PhD,Excellent
+144,52,25,3817,14,Engineering,Mid,Bachelor,Average
+145,42,4,11367,57,Finance,Entry,High School,Excellent
+146,59,32,12939,87,Operations,Mid,Master,Poor
+147,39,6,8946,67,Sales,Mid,High School,Good
+148,53,30,6805,29,Finance,Manager,Master,Poor
+149,27,2,5595,29,Finance,Entry,PhD,Good
+150,50,0,2678,29,Sales,Mid,High School,Excellent
+151,33,3,10679,78,Operations,Manager,Master,Average
+152,30,2,14420,32,Engineering,Manager,PhD,Average
+153,39,9,2917,38,Finance,Manager,High School,Poor
+154,43,18,3906,90,Operations,Manager,Master,Excellent
+155,55,12,5149,83,Finance,Entry,Master,Poor
+156,40,8,11634,38,HR,Mid,PhD,Poor
+157,50,27,3022,28,HR,Senior,PhD,Good
+158,44,17,14116,5,Operations,Senior,Bachelor,Good
+159,33,1,11805,14,Marketing,Senior,High School,Poor
+160,44,18,6126,0,Finance,Senior,Bachelor,Good
+161,55,24,6986,4,HR,Manager,Bachelor,Excellent
+162,52,19,5748,9,Operations,Mid,PhD,Poor
+163,55,2,3009,68,HR,Entry,PhD,Good
+164,22,1,6383,74,Sales,Senior,Bachelor,Good
+165,26,5,13652,5,Finance,Entry,Master,Average
+166,26,2,13282,22,Marketing,Mid,PhD,Good
+167,49,23,4258,93,Marketing,Senior,Master,Good
+168,42,15,9953,47,Engineering,Mid,PhD,Poor
+169,44,7,2965,94,Finance,Manager,Master,Average
+170,45,4,9786,0,Marketing,Senior,Bachelor,Good
+171,33,3,9828,63,Finance,Manager,PhD,Average
+172,43,19,6601,90,Operations,Senior,Master,Good
+173,43,12,5751,11,Operations,Entry,Bachelor,Average
+174,50,25,5413,83,HR,Senior,Bachelor,Average
+175,39,5,10359,40,Marketing,Senior,Bachelor,Good
+176,44,23,4556,61,Engineering,Mid,PhD,Good
+177,52,1,8360,64,Operations,Entry,PhD,Excellent
+178,50,13,7154,17,Operations,Entry,Master,Poor
+179,24,3,8688,85,Engineering,Manager,Bachelor,Average
+180,55,7,2891,83,Sales,Manager,Master,Poor
+181,27,3,14403,45,Sales,Mid,Master,Poor
+182,26,2,14187,79,Sales,Entry,Bachelor,Good
+183,48,25,9665,64,Engineering,Senior,High School,Average
+184,34,11,5939,32,HR,Senior,High School,Poor
+185,29,1,13141,68,Engineering,Mid,Bachelor,Average
+186,41,10,5314,64,Operations,Entry,High School,Poor
+187,49,25,14240,41,Engineering,Mid,High School,Excellent
+188,41,2,4820,69,Operations,Senior,High School,Good
+189,24,3,5831,9,Operations,Senior,High School,Poor
+190,59,27,10047,0,Operations,Entry,Bachelor,Good
+191,45,12,12997,80,Marketing,Entry,Master,Average
+192,53,28,12727,34,Engineering,Entry,High School,Excellent
+193,56,22,3643,33,Operations,Entry,Master,Poor
+194,50,23,3094,69,Sales,Mid,PhD,Average
+195,38,0,3267,82,Finance,Mid,High School,Poor
+196,50,28,8817,97,Finance,Senior,PhD,Poor
+197,24,3,3966,32,Sales,Senior,Master,Good
+198,23,1,9789,83,Sales,Manager,Bachelor,Excellent
+199,53,21,6493,32,Sales,Entry,PhD,Poor
+200,38,7,11125,22,Operations,Manager,PhD,Good
