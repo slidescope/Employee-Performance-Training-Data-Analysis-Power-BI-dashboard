@@ -1,0 +1,1 @@
+![Employee Performance & Training Dashboard](https://github.com/slidescope/Employee-Performance-Training-Data-Analysis-Power-BI-dashboard/blob/main/Employee%20Performance%20&%20Training%20Data%20Analysis.jpg?raw=true)
